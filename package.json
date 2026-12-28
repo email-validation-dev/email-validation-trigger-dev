@@ -1,0 +1,51 @@
+{
+  "name": "@email-validation/trigger-dev",
+  "version": "1.0.4",
+  "description": "Ready-made Trigger.dev tasks that check an email address or a list with the email-validation.org API.",
+  "keywords": [
+    "trigger.dev",
+    "background-jobs",
+    "tasks",
+    "email",
+    "email-validation",
+    "email-verification"
+  ],
+  "homepage": "https://email-validation.org/",
+  "author": "Email Validation LLC <support@email-validation.org>",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "peerDependencies": {
+    "@trigger.dev/sdk": ">=4.0.0 <5.0.0"
+  },
+  "dependencies": {
+    "@email-validation/sdk": "^1.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/email-validation-dev/email-validation-trigger-dev.git"
+  },
+  "bugs": {
+    "email": "support@email-validation.org"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
