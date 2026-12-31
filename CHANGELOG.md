@@ -3,6 +3,14 @@
 All notable changes to the Trigger.dev tasks. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.6] - 2026-12-31
+
+- Security fixes. Please update to 1.0.6.
+
+## [1.0.5] - 2026-12-31
+
+- Built with the types of our JavaScript SDK 1.3.1. No change in the code.
+
 ## [1.0.4] - 2026-12-28
 
 - Built with the types of our JavaScript SDK 1.3.0. No change in the code.
