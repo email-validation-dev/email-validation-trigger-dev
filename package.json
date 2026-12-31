@@ -1,6 +1,6 @@
 {
   "name": "@email-validation/trigger-dev",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Ready-made Trigger.dev tasks that check an email address or a list with the email-validation.org API.",
   "keywords": [
     "trigger.dev",
