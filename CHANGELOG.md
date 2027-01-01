@@ -3,6 +3,11 @@
 All notable changes to the Trigger.dev tasks. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.8] - 2027-01-01
+
+- The instructions in the download now install the package from npm. No change in the code. Please update to
+  1.0.8.
+
 ## [1.0.7] - 2026-12-31
 
 - Built with the types of our JavaScript SDK 1.3.2. No change in the code.

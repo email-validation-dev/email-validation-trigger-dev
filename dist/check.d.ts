@@ -1,6 +1,6 @@
 import { type ValidationResult } from '@email-validation/sdk';
 import { type ItemError } from './messages.ts';
-export declare const USER_AGENT = "email-validation-trigger-dev/1.0.7 (email-validation-js/1.3.2)";
+export declare const USER_AGENT = "email-validation-trigger-dev/1.0.8 (email-validation-js/1.3.2)";
 /** A browser key works only from the pages of its allowed origins, never from a server (or a Trigger.dev run). */
 export declare const BROWSER_KEY: RegExp;
 /** The four definite verdicts; `unknown` is an answer, not a verdict. */
